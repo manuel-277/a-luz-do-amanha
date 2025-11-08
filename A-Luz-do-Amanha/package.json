@@ -1,0 +1,16 @@
+{
+  "name": "a-luz-do-amanha",
+  "version": "1.0.0",
+  "description": "A Luz do Amanhã - App de mensagens",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}

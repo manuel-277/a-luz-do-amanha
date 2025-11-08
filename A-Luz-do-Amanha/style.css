@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #0f1a2a, #1a1a3a);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Orbitron', sans-serif;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.login-container {
+    text-align: center;
+    padding: 40px;
+    background: rgba(15, 26, 42, 0.7);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    box-shadow: 0 10px 50px rgba(125, 76, 230, 0.3);
+    max-width: 400px;
+    width: 90%;
+    border: 1px solid rgba(0, 245, 255, 0.1);
+}
+
+.logo {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    background: linear-gradient(45deg, #00f5ff, #7d4ce6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(0, 245, 255, 0.3);
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(125, 76, 230, 0.5);
+}
+
+p {
+    color: #ccc;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 1rem;
+    border: 1px solid rgba(0, 245, 255, 0.2);
+    outline: none;
+    transition: all 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 15px rgba(0, 245, 255, 0.5);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(45deg, #00f5ff, #7d4ce6);
+    color: #000;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 245, 255, 0.4);
+}
+
+.footer a {
+    color: #00f5ff;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard */
+.dashboard {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f1a2a, #1a1a3a);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0, 245, 255, 0.2);
+}
+
+header h1 {
+    font-size: 1.5rem;
+    background: linear-gradient(45deg, #00f5ff, #7d4ce6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#logoutBtn {
+    padding: 8px 16px;
+    background: rgba(255, 0, 0, 0.3);
+    border: 1px solid rgba(255, 0, 0, 0.5);
+    color: #ff5555;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.post-form {
+    margin: 20px 0;
+}
+
+#messageInput {
+    width: 100%;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(0, 245, 255, 0.2);
+    border-radius: 12px;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    resize: vertical;
+    min-height: 100px;
+    font-size: 1rem;
+}
+
+#messagesList {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-height: 60vh;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.message {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 4px solid #00f5ff;
+    color: #fff;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.message .author {
+    font-size: 0.9rem;
+    color: #00f5ff;
+    opacity: 0.8;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .dashboard {
+        padding: 15px;
+    }
+
+    .login-container {
+        padding: 30px;
+    }
+
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    .message {
+        font-size: 0.9rem;
+    }
+}
+
+/* Rodapé com nome do criador */
+footer {
+    margin-top: auto;
+    padding: 20px;
+    text-align: center;
+    color: #aaa;
+    font-size: 0.8rem;
+    border-top: 1px solid rgba(0, 245, 255, 0.1);
+}
+
+footer p {
+    margin: 0;
+}
